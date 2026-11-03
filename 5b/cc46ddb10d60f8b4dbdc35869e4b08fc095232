@@ -1,0 +1,19 @@
+.Rprofile
+  s_d32a325e700d94::t_d7687572d85bc2 2-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5bcc46ddb10d60f8b4dbdc35869e4b08fc095232",
+  "prompts": {},
+  "sessions": {
+    "s_d32a325e700d94": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a140a2-a052-7eb1-8e0e-7c9e5de5a277",
+        "model": "unknown"
+      },
+      "human_author": "Ali Aras <aliaras@outlook.com>"
+    }
+  }
+}
