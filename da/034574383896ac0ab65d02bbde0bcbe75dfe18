@@ -1,0 +1,41 @@
+.Rprofile
+  s_3de6e0b0089807::t_33109b34ae0c71 40-43
+  s_3de6e0b0089807::t_6a39bc6e0e6855 48
+  s_cf2ca1d1ce45c3::t_88a02fb87fb1d1 13-32,49
+  s_3de6e0b0089807::t_9d4135059bcffc 38-39,44,46-47
+  s_3de6e0b0089807::t_54b787c2cde060 33-37,45
+renv.lock
+  s_98e33764b3fe19::t_6c1d19494426d3 12-3233,3239-3596,3598-3681,3683-3687,3691-3729,3731-3808,3810-4021,4024-4025,4027-4065,4067-4140,4142-4143,4145-4147,4149-4182,4185-4188,4190-4216,4218-4287
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "da034574383896ac0ab65d02bbde0bcbe75dfe18",
+  "prompts": {},
+  "sessions": {
+    "s_3de6e0b0089807": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6216b60b-7e4e-4306-8079-8fb6d1c284c6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Ali Aras <aliaras@outlook.com>"
+    },
+    "s_98e33764b3fe19": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3a15998c-9c62-46ad-8cda-5658b2c9e87a",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Ali Aras <aliaras@outlook.com>"
+    },
+    "s_cf2ca1d1ce45c3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b123f044-6ab4-4dd9-afdc-75b93a4b7c83",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Ali Aras <aliaras@outlook.com>"
+    }
+  }
+}
